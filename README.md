@@ -35,47 +35,47 @@
 
 ## 👨‍💻 About Me
 
-```js
-const prince = {
-  identity: {
-    name: "Prince Purohit",
-    college: "IIIT Bhopal",
-    targetRoles: [
-      "Software Engineer",
-      "Full-Stack Developer",
-      "Data Science & ML",
-    ],
-  },
-  education: {
-    degree: "B.Tech in Computer Science & Engineering (Data Science)",
-    institute: "Indian Institute of Information Technology, Bhopal",
-    batch: "2024 - 2028",
-  },
-  philosophy: "Ship clean production systems, measure real user impact, and stay honest about engineering.",
-  impactInProduction: {
-    company: "Klimb",
-    role: "Software Engineer Intern",
-    duration: "May 2026 - Jul 2026",
-    highlights: [
-      "🎙️ Built real-time audio meeting & transcription feature used by 100+ users (React, Node.js)",
-      "📧 Automated overdue-candidate email alerts via Node.js scheduled jobs",
-      "🧩 Built reusable React components in collaboration with the product team",
-    ],
-  },
-  researchAndML: {
-    project: "Gas Sensor Drift Classification and Drift Compensation",
-    dataset: "UCI Gas Sensor Array Drift (archive.ics.uci.edu/dataset/224/gas)",
-    team: "Group of 2 | Supervised by Dr. Gagan Vishwakarma",
-    contribution: "Frontend built by me; Flask backend built with AI assistance",
-  },
-  problemSolving: {
-    codeforces: "Specialist (Max Rating: 1574 | Top 15%)",
-    leetcode: "Knight (Max Rating: 1874 | Top 8%)",
-    codechef: "3-Star",
-    hackathon: "Top 5% among 300,000+ students at Adobe University Hackathon 2026",
-    dsaCount: "1000+ problems solved",
-  },
-  availability: "Open to SWE, Full-Stack & Data Science/ML internships and full-time roles",
+```rust
+let prince = Engineer {
+    identity: Identity {
+        name: "Prince Purohit",
+        college: "IIIT Bhopal",
+        target_roles: vec![
+            "Software Engineer",
+            "Full-Stack Developer",
+            "Data Science & ML",
+        ],
+    },
+    education: Education {
+        degree: "B.Tech in Computer Science & Engineering (Data Science)",
+        institute: "Indian Institute of Information Technology, Bhopal",
+        batch: "2024 - 2028",
+    },
+    philosophy: "Ship clean production systems, measure real user impact, and stay honest about engineering.",
+    impact_in_production: Internship {
+        company: "Klimb",
+        role: "Software Engineer Intern",
+        duration: "May 2026 - Jul 2026",
+        highlights: vec![
+            "🎙️ Built real-time audio meeting & transcription feature used by 100+ users (React, Node.js)",
+            "📧 Automated overdue-candidate email alerts via Node.js scheduled jobs",
+            "🧩 Built reusable React components in collaboration with the product team",
+        ],
+    },
+    research_and_ml: Research {
+        project: "Gas Sensor Drift Classification and Drift Compensation",
+        dataset: "UCI Gas Sensor Array Drift (archive.ics.uci.edu/dataset/224/gas)",
+        team: "Group of 2 | Supervised by Dr. Gagan Vishwakarma",
+        contribution: "Frontend built by me; Flask backend built with AI assistance",
+    },
+    problem_solving: Achievements {
+        codeforces: "Specialist (Max Rating: 1574 | Top 15%)",
+        leetcode: "Knight (Max Rating: 1874 | Top 8%)",
+        codechef: "3-Star",
+        hackathon: "Top 5% among 300,000+ students at Adobe University Hackathon 2026",
+        dsa_count: "1000+ problems solved",
+    },
+    availability: "Open to SWE, Full-Stack & Data Science/ML internships and full-time roles",
 };
 ```
 
@@ -210,7 +210,11 @@ const prince = {
 ## 🐍 Contribution Snake
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/princepurohit3110/princepurohit3110/output/snake.svg" width="100%" alt="GitHub Contribution Snake Animation" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/princepurohit3110/princepurohit3110/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/princepurohit3110/princepurohit3110/output/github-snake.svg" />
+    <img src="https://raw.githubusercontent.com/princepurohit3110/princepurohit3110/output/github-snake-dark.svg" width="100%" alt="GitHub Contribution Snake Animation" />
+  </picture>
 </div>
 
 ---
