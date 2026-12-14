@@ -1,4 +1,4 @@
-name: Generate Contribution Snake
+name: Generate 3D Contribution Skyline
 
 on:
   schedule:
@@ -17,18 +17,18 @@ jobs:
     timeout-minutes: 10
 
     steps:
-      - name: Generate cyber/tokyonight snake SVGs
-        uses: Platane/snk/svg-only@v3
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/github-snake-dark.svg?palette=github-dark&color_snake=#58A6FF&color_dots=#161b22,#1a2b3c,#203a43,#2c5364,#58A6FF
-            dist/github-snake.svg?color_snake=#2c5364&color_dots=#ebedf0,#bfd6f6,#79b8ff,#2c5364,#0f2027
+      - uses: actions/checkout@v4
 
-      - name: Push snake SVGs to output branch
+      - name: Generate 3D contribution SVGs
+        uses: yoshi389111/github-profile-3d-contrib@main
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+
+      - name: Push 3D SVGs to output branch
         uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
-          build_dir: dist
+          build_dir: profile-3d-contrib
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
