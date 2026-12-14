@@ -244,18 +244,6 @@ let prince = Engineer {
 
 ---
 
-## 🐉 Coding Dragon (Drago)
-
-<div align="center">
-  <a href="https://github.com/princepurohit3110/drago">
-    <img src="https://raw.githubusercontent.com/princepurohit3110/drago/main/assets/dragon.gif" width="650" alt="My Evolving Coding Dragon" />
-    <br />
-    <img src="https://raw.githubusercontent.com/princepurohit3110/drago/main/assets/dragon-status.svg" width="650" alt="Drago Status Card" />
-  </a>
-</div>
-
----
-
 ## 🏆 Achievements & Leadership
 
 - ⚔️ **Codeforces Specialist** — Max rating **1574** (**top 15%**)
