@@ -236,14 +236,10 @@ let prince = Engineer {
 
 ---
 
-## 🏙️ 3D Contribution Skyline
+## 🛸 Contribution Space Shooter
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/princepurohit3110/princepurohit3110/output/profile-night-view.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/princepurohit3110/princepurohit3110/output/profile-gitblock.svg" />
-    <img src="https://raw.githubusercontent.com/princepurohit3110/princepurohit3110/output/profile-night-view.svg" width="100%" alt="3D Contribution Skyline" />
-  </picture>
+  <img src="https://raw.githubusercontent.com/princepurohit3110/princepurohit3110/main/gh-space-shooter.gif" width="100%" alt="GitHub Contribution Space Shooter" />
 </div>
 
 ---
